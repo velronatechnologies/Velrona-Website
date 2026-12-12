@@ -102,6 +102,12 @@ const Footer = () => {
             </p>
             <div className="flex items-center gap-6">
               <a
+                href="/privacy-policy"
+                className="text-sm text-muted-foreground hover:text-foreground transition-colors"
+              >
+                Privacy Policy
+              </a>
+              <a
                 href="/terms-conditions"
                 className="text-sm text-muted-foreground hover:text-foreground transition-colors"
               >

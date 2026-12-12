@@ -161,7 +161,10 @@ const TermsConditions = () => {
                                     8. Privacy
                                 </h2>
                                 <p className="text-base lg:text-lg text-foreground leading-relaxed">
-                                    Use of the Services is also governed by Velrona's Privacy Policy, which explains how we
+                                    Use of the Services is also governed by Velrona's{" "}
+                                    <a href="/privacy-policy" className="text-accent hover:underline">
+                                        Privacy Policy
+                                    </a>, which explains how we
                                     collect, use, and protect your information.
                                 </p>
                             </section>
