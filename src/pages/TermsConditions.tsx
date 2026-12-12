@@ -48,7 +48,7 @@ const TermsConditions = () => {
                                     <li><strong>Onekit Inc</strong> – A creative marketing agency delivering branding, advertising, and digital marketing solutions.</li>
                                     <li><strong>Ticpin</strong> – A ticketing platform for events, dining, and turf bookings.</li>
                                     <li><strong>Ofran</strong> – Provides legal services for businesses.</li>
-                                    <li><strong>Caury Farms</strong> – Produces cow products and manages coconut farms.</li>
+                                    <li><strong>Caury Farms</strong> – Produces products and manages coconut farms.</li>
                                     <li><strong>Baky</strong> – Brings you handcrafted desserts made with care, using quality ingredients and baked to perfection.</li>
                                     <li><strong>Paddl</strong> – Offers premium pickleball courts designed for every skill level, well-maintained and high-quality spaces.</li>
                                 </ul>

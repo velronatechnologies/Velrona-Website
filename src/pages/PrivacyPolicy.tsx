@@ -50,7 +50,7 @@ const PrivacyPolicy = () => {
                                     <li><strong>Onekit Inc</strong> – A creative marketing agency delivering branding, advertising, and digital marketing solutions.</li>
                                     <li><strong>Ticpin</strong> – A ticketing platform for events, dining, and turf bookings.</li>
                                     <li><strong>Ofran</strong> – Provides legal services for businesses.</li>
-                                    <li><strong>Caury Farms</strong> – Produces cow products and manages coconut farms.</li>
+                                    <li><strong>Caury Farms</strong> – Produces products and manages coconut farms.</li>
                                     <li><strong>Baky</strong> – Brings you handcrafted desserts made with care, using quality ingredients and baked to perfection.</li>
                                     <li><strong>Paddl</strong> – Offers premium pickleball courts designed for every skill level, with well-maintained and high-quality spaces.</li>
                                 </ul>
@@ -558,8 +558,8 @@ const PrivacyPolicy = () => {
                                     </p>
                                     <p className="text-base lg:text-lg text-foreground">
                                         <strong>Email:</strong>{" "}
-                                        <a href="mailto:support@velrona.com" className="text-accent hover:underline">
-                                            support@velrona.com
+                                        <a href="mailto:dharunbalaji@velrona.com" className="text-accent hover:underline">
+                                            dharunbalaji@velrona.com
                                         </a>
                                     </p>
                                     <p className="text-base lg:text-lg text-foreground">
